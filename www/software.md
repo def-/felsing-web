@@ -5,12 +5,6 @@ title: Software
 
 # Software
 
-## HookRace (since 2014)
-
-Planned successor of [DDNet](https://ddnet.org/), but then turned into my blog:
-
-- [HookRace Blog](https://hookrace.net/)
-
 ## DDraceNetwork (since 2013)
 
 ![DDraceNetwork logo](../ddnet-logo.svg)
