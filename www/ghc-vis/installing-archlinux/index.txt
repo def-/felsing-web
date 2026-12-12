@@ -8,7 +8,7 @@ This document explains how to install ghc-vis on Arch Linux.
 == Install [haskell-core]
 
 Visit
-https://wiki.archlinux.org/index.php/ArchHaskell#haskell-core
+https://web.archive.org/web/20150801154829/https://wiki.archlinux.org/index.php/ArchHaskell#.5Bhaskell-core.5D
 and install the [haskell-core] repository.
 
 == Install dependencies of ghc-vis

@@ -453,7 +453,7 @@ using GHCi's debugger:
 <video width="640" height="480" controls>
   <source src="debugger.mp4" type="video/mp4" />
   <source src="debugger.webm" type="video/webm" />
-  Your browser does not seem to support h264 or webm videos, please down the video below.
+  Your browser does not seem to support h264 or webm videos, please download the video below.
 </video>
 ++++
 *Download Video:* link:debugger.mp4[], link:debugger.webm[]

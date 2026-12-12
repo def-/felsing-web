@@ -51,7 +51,7 @@ This can be simplified once these issues are resolved:
 
 - https://github.com/gtk2hs/gtk2hs/issues/139
 - https://github.com/gtk2hs/gtk2hs/pull/152
-- https://github.com/Alexpux/MINGW-packages/issues/737
+- https://github.com/msys2/MINGW-packages/issues/737
 - https://github.com/ellson/graphviz/issues/19
 
 Follow the instructions printed by the last cabal install. They should tell

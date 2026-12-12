@@ -21,9 +21,9 @@ author:
 pages_list:
   Blog: 'https://hookrace.net/'
   DDNet: 'https://ddnet.org/'
-  Software: '/software'
-  Research: '/research'
-  Teaching: '/teaching'
+  Software: '/software/'
+  Research: '/research/'
+  Teaching: '/teaching/'
 
 # Custom vars
 version:          1.0.0

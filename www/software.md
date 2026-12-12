@@ -17,14 +17,14 @@ DDraceNetwork is a cooperative online 2D platformer. What started as a simple mo
 
 ## The Nim programming language (2014-2016)
 
-I was an active contributor in the [Nim](http://nim-lang.org/) programming language:
+I was an active contributor to the [Nim](http://nim-lang.org/) programming language:
 
 - [nim-unsorted](https://github.com/def-/nim-unsorted): A huge list of small programs I wrote in Nim
 - [bigints](https://github.com/nim-lang/bigints): Pure BigInts library
 - [NimES](https://github.com/def-/nimes): NES Emulator
 - [My libraries](https://github.com/search?q=user%3Adef-+nim)
 
-I held a talk at the [GPN14](https://entropia.de/GPN14) about Nim:
+I gave a talk at [GPN14](https://entropia.de/GPN14) about Nim:
 
 - [Slides](../nimrod/nimrod-gpn14.pdf) (in German)
 - [Talk Website](https://entropia.de/GPN14:Nimrod) (in German)
@@ -35,15 +35,15 @@ I held a talk at the [GPN14](https://entropia.de/GPN14) about Nim:
 Using [AFL](http://lcamtuf.coredump.cx/afl/) I have discovered a few interesting crashes in software:
 
 - [WavPack](https://github.com/dbry/WavPack/commit/5d4e146c9f40b08c6a2a6c35dd8340f7fb1d837c)
-- [opus-tools](https://git.xiph.org/?p=opus-tools.git;a=commit;h=f6963f289a4644bc11ab68934b9ce2df870a8516)
+- [opus-tools](https://github.com/xiph/opus-tools/commit/f6963f289a4644bc11ab68934b9ce2df870a8516)
 - [zsh](http://www.zsh.org/mla/workers/2014/msg01668.html)
-- FreeType: [CFF](http://git.savannah.gnu.org/cgit/freetype/freetype2.git/commit/?id=c9ca6ffc9442b4b127f948e2d993454aa7791e59), [T42](http://git.savannah.gnu.org/cgit/freetype/freetype2.git/commit/?id=b94381134efd41c6885d38e08d14106feec7284b)
-- [MKVToolNix](https://trac.bunkus.org/ticket/1089)
+- FreeType: [CFF](https://github.com/freetype/freetype/commit/c9ca6ffc9442b4b127f948e2d993454aa7791e59), [T42](https://github.com/freetype/freetype/commit/b94381134efd41c6885d38e08d14106feec7284b)
+- [MKVToolNix](https://codeberg.org/mbunkus/mkvtoolnix/issues/1089)
 
 ## Haskell
 ### gifstream (2012)
 
-Make interactive games in Haskell using GIF streams that can be shown in the webbrowser. An example of snake is included. Compile and run:
+Make interactive games in Haskell using GIF streams that can be shown in the web browser. An example of snake is included. Compile and run:
 
     $ ghc -O3 -threaded SnakeFinished.hs
     $ ./SnakeFinished
@@ -89,7 +89,7 @@ For an example of using this library try the accompanying Demo.hs with the dot-f
 [<img style="float: left; width: 49%" src="../rotary-element/t2n-re-scaled.png">](../rotary-element/t2n-re.png) [<img style="float: left; width: 49%" src="../rotary-element/t2n3-ca-scaled.png">](../rotary-element/t2n3-ca.png)
 <br style="clear: both"/>
 
-Simulates Rotary Element circuits. Contains the examples from the [original paper](http://www.springerlink.com/content/2gq878u4w7jwyu2u/).
+Simulates Rotary Element circuits. Contains the examples from the [original paper](https://doi.org/10.1007/3-540-45132-3_6).
 
 - [Source Code](https://github.com/def-/re-simulation)
 
